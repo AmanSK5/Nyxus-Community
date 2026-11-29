@@ -30,7 +30,7 @@ The version, the deployment type (Kubernetes or Compose), what you did, what you
 
 ## Shadow AI Guard
 
-[Shadow AI Guard](https://github.com/AmanSK5/shadow-ai-guard) is the open-source edition, with its own repository for issues and discussions. Nyxus adds accounts and roles, central settings, the fleet inventory, detection sources set up from the console, budget, evidence packs, the assistant in Slack and Teams, and support. The guide to moving from one to the other is in the [knowledge base](https://nyxus.co.uk/kb).
+[Shadow AI Guard](https://github.com/AmanSK5/shadow-ai-guard) is the open-source edition, with its own repository for issues and discussions. Nyxus adds accounts and roles, central settings, the fleet inventory, detection sources set up from the console, AI spend, evidence packs, the assistant in Slack and Teams, and support. The guide to moving from one to the other is in the [knowledge base](https://nyxus.co.uk/kb).
 
 ---
 
